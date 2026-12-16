@@ -1,0 +1,28 @@
+{
+  "name": "ksfraser/ksf-youtube-uploader",
+  "description": "Business logic for uploading videos to YouTube with OAuth2 token management",
+  "type": "library",
+  "license": "GPL-3.0-or-later",
+  "require": {
+    "php": ">=7.4",
+    "google/apiclient": "^2.15"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "Ksfraser\\YoutubeUploader\\": "src/Ksfraser/YoutubeUploader/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Ksfraser\\YoutubeUploader\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "platform": {
+      "php": "7.4.33"
+    }
+  }
+}
